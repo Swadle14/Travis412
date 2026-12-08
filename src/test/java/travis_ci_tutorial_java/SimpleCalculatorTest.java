@@ -15,11 +15,11 @@ public class SimpleCalculatorTest {
 		SimpleCalculator calc = new SimpleCalculator();
 		assertEquals(calc.minus(5, 3), 2);
 	}
-	public void testminus() {
+	public void testmult() {
 		SimpleCalculator calc = new SimpleCalculator();
 		assertEquals(calc.mult(1, 2), 2);
 	}
-	public void testminus() {
+	public void testdiv() {
 		SimpleCalculator calc = new SimpleCalculator();
 		assertEquals(calc.div(8, 4), 2);
 	}
